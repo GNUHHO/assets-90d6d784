@@ -1,1 +1,1 @@
-{"run":"50607221294","url":"","port":"","health":"","restarts":30,"up":298,"ts":1797758950,"status":"crashed","err":"struct.error: unpack requires a buffer of 271 bytes","next":"","next_ts":0}
+{"run":"50607221294","url":"","port":"","health":"","restarts":30,"up":302,"ts":1797758954,"status":"stopped","err":"struct.error: unpack requires a buffer of 271 bytes","next":"hancony333/assets-90d6d784","next_ts":1797758954}
